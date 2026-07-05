@@ -109,7 +109,7 @@ smart-lender/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/deva-gec/smart-lender.git
+git clone https://github.com/eshuabhiloki12345t/smart-lender-gec
 cd smart-lender
 ```
 
@@ -255,9 +255,9 @@ Ensure models are trained before deploying so `models/xgboost_model.pkl` is incl
 
 | Name | Role |
 |------|------|
-| K Deva Venkata Prem Sai | Project Lead & Developer |
+|Eswar Para| Team Lead &Developer|
+| K Deva Venkata Prem Sai | Team member |
 | Pravallika Banavath | Team Member |
-| Eswar Para | Team Member |
 | Pedaprolu S V N Hasini Pravallika | Team Member |
 | Bhukya Suneetha | Team Member |
 
@@ -285,4 +285,4 @@ MIT License — see repository for details.
 
 ## Repository
 
-**GitHub:** [https://github.com/deva-gec/smart-lender](https://github.com/deva-gec/smart-lender)
+**GitHub:** [https://github.com/eshuabhiloki12345t/smart-lender-gec](https://github.com/eshuabhiloki12345t/smart-lender-gec)
