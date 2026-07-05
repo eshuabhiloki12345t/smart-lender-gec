@@ -7,8 +7,8 @@
 | Field | Details |
 |-------|---------|
 | **Project Title** | Smart Lender: Machine Learning-Powered Loan Approval System |
-| **Author** | K Deva Venkata Prem Sai & Team |
-| **GitHub** | https://github.com/deva-gec/smart-lender |
+| **Author** | Eswar Para & Team |
+| **GitHub** | https://github.com/eshuabhiloki12345t/smart-lender-gec |
 | **Date** | July 2026 |
 
 ---
